@@ -26,6 +26,16 @@ RimWorld/Mods/Rim-Solar-Flare-Shield/Textures/...
 
 启动游戏，在 Mod 列表中启用 `Solar Flare Shield`，并确保它排在 Harmony 后面。研究“太阳耀斑屏蔽”后即可建造“太阳耀斑屏蔽器”。
 
+## 第三方贴图署名 / Texture credits
+
+`Textures/SolarFlareShield/` 下的三张贴图来自 [RT Solar Flare Shield](https://github.com/Ratysz/RT_SolarFlareShield)，画师为 **LastXsile**（见[上游署名](https://github.com/Ratysz/RT_SolarFlareShield/blob/master/About/About.xml)）。
+
+- [`Building_RTMagneticShield.png`](https://github.com/Ratysz/RT_SolarFlareShield/blob/master/Textures/RT_Buildings/Building_RTMagneticShield.png)：建筑底座
+- [`Building_RTMagneticShield_Top.png`](https://github.com/Ratysz/RT_SolarFlareShield/blob/master/Textures/RT_Buildings/Building_RTMagneticShield_Top.png)：旋转顶盖
+- [`Building_RTMagneticShield_UI.png`](https://github.com/Ratysz/RT_SolarFlareShield/blob/master/Textures/RT_UI/Building_RTMagneticShield_UI.png)：界面图标
+
+Texture artwork by **LastXsile**, from RT Solar Flare Shield. See the [upstream repository's license file](https://github.com/Ratysz/RT_SolarFlareShield/blob/master/LICENSE.txt).
+
 ## 构建
 
 仓库包含可直接使用的 `Assemblies/SolarFlareShield.dll`。源码工程文件为 `SolarFlareShield.csproj`，`build.ps1` 和项目文件默认依赖本机 RimWorld 与 Harmony 安装路径；换机器构建时需提供对应依赖路径。构建输出写入仓库根目录的 `Assemblies` 文件夹。包标识保持不变，以便已有存档继续识别这个 Mod。
